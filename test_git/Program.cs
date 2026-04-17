@@ -10,6 +10,19 @@ namespace test_git
     {
         static void Main(string[] args)
         {
+            Console.Write("enter name:");
+            string names =Console.ReadLine();
+            name(names);
+        }
+        public static void name(string names)
+        {
+            color();
+            Console.WriteLine(names);
+            Console.ResetColor();
+        }
+        public static void color()
+        {
+            Console.ForegroundColor = ConsoleColor.Green;
         }
     }
 }
